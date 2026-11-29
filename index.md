@@ -96,7 +96,7 @@ in this class, you should work through <b><a href="pretest/index.html">these pra
       <th scope="row">10</th>
       <td>Monday, November 30th</td>
       <td><a href="disc10/index.html">Regression</a></td>
-    </tr>-->
+    </tr>
   </tbody>
 </table>
 </center>
