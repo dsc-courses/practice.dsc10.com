@@ -5,6 +5,7 @@ Some problems on this exam have walkthrough videos available:
 - [Problem 7](https://podcast.ucsd.edu/watch/sp26/dsc10_a00/14#36:45)
 - [Problem 9](https://podcast.ucsd.edu/watch/sp26/dsc10_a00/14#5:15)
 - [Problem 10](https://podcast.ucsd.edu/watch/sp26/dsc10_a00/14#21:55)
+
 ---
 
 Trick-or-treating is a Halloween tradition, where children wear costumes and walk around their neighborhood from house to house to collect candy. In this exam, you'll work with a data set representing the candy given out on Halloween. Each row represents one type of candy given out by one house in San Diego.

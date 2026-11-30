@@ -7,6 +7,7 @@ Some problems on this exam have walkthrough videos available:
 - [Problem 8](https://podcast.ucsd.edu/watch/wi26/dsc10_b00/28#45:35)
 - [Problem 9](https://podcast.ucsd.edu/watch/wi26/dsc10_b00/27#43:20)
 - [Problem 11](https://podcast.ucsd.edu/watch/wi26/dsc10_b00/28#28:00)
+
 ---
 
 Winter is coming, and everyone is feeling the colder weather. In the DataFrame `snow`, each row corresponds to a city-date combination representing the weather conditions in that city on a particular day. The DataFrame is sorted by date in reverse chronological order, with cities in no particular order. The columns are:

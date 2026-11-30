@@ -4,6 +4,7 @@ Some problems on this exam have walkthrough videos available:
 
 - [Problem 6](https://podcast.ucsd.edu/watch/sp26/dsc10_a00/29#38:05)
 - [Problem 10](https://podcast.ucsd.edu/watch/sp26/dsc10_a00/29#42:55)
+
 ---
 
 Credit cards allow consumers to make purchases by borrowing money and paying it back later. Credit card companies are wary of granting this borrowing ability to consumers who may not be able to pay back their debt. Therefore, potential credit card carriers must submit an application that contains information about themselves and their history of paying back debt. 
