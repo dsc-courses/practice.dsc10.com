@@ -1,3 +1,11 @@
+#### Video 🎥
+
+Some problems on this exam have walkthrough videos available:
+
+- [Problem 4](https://podcast.ucsd.edu/watch/sp26/dsc10_a00/28#32:25)
+- [Problem 11](https://podcast.ucsd.edu/watch/sp26/dsc10_a00/29#2:25)
+---
+
 Bill has opened a bookstore, called Bill's Book Bonanza. In the DataFrame `bookstore`, each row corresponds to a unique book available at this bookstore. The index is `"ISBN"` (`int`), which is a unique identifier for books. The columns are:
 
 - `"title"` (`str`): The title of the book. 

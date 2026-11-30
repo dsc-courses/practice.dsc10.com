@@ -29,4 +29,6 @@ Following this logic, each of the five flights from SAN gets paired with each of
 
 # END SOLUTION
 
+**🎥 A [solution walkthrough video](https://podcast.ucsd.edu/watch/sp26/dsc10_b00/14#3:53) is available for this problem.**
+
 # END PROB

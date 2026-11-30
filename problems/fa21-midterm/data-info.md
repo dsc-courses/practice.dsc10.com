@@ -1,3 +1,10 @@
+#### Video 🎥
+
+Some problems on this exam have walkthrough videos available:
+
+- [Problem 5](https://podcast.ucsd.edu/watch/sp26/dsc10_b00/14#3:53)
+---
+
 King Triton, UCSD's mascot, is quite the traveler! Throughout this exam, we will be working with the `flights` DataFrame, which details several facts about each of the flights that King Triton has been on over the past few years. The first few rows of `flights` are shown below.
 
 <center><img src='../assets/images/fa21-midterm/flights.png' width=40%></center>
