@@ -1,3 +1,15 @@
+#### Video 🎥
+
+Some problems on this exam have walkthrough videos available:
+
+- [Problem 1](https://podcast.ucsd.edu/watch/fa25/dsc10_b00/13#43:35)
+- [Problem 4](https://podcast.ucsd.edu/watch/fa25/dsc10_a00/13#4:35)
+- [Problem 5](https://podcast.ucsd.edu/watch/fa25/dsc10_a00/13#20:40)
+- [Problem 6](https://podcast.ucsd.edu/watch/fa25/dsc10_a00/13#41:35)
+- [Problem 7](https://podcast.ucsd.edu/watch/fa25/dsc10_b00/13#21:37)
+
+---
+
 One month ago today, President Donald Trump announced his plan to impose so-called "reciprocal" tariffs on goods imported into the US from other countries. Tariffs are taxes charged by a government on imported goods, at a specific percentage of the value of the goods.
 
 At a "Liberation Day" ceremony outside the White House, Trump held up a printed chart of countries, the tariffs they charge to the US, and the planned reciprocal tariff on goods from that country into the US. We have the data from that printed chart stored in the `tariffs` DataFrame, whose first few rows are shown below. `tariffs` contains 50 rows in total.

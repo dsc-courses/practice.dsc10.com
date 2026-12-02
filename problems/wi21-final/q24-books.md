@@ -25,5 +25,6 @@ underlying distributions.
 <average>90</average>
 # END SOLUTION
 
+**🎥 A [solution walkthrough video](https://podcast.ucsd.edu/watch/fa25/dsc10_b00#7:15) is available for this problem.**
 
 # END PROB

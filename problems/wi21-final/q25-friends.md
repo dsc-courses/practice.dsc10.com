@@ -24,5 +24,6 @@ correlations between time and the number of friends.
 <average>90</average>
 # END SOLUTION
 
+**🎥 A [solution walkthrough video](https://podcast.ucsd.edu/watch/fa25/dsc10_b00#11:27) is available for this problem.**
 
 # END PROB

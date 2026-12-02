@@ -25,4 +25,6 @@ An analogy to this hypothesis test can be found in the "fair or unfair coin" pro
 
 # END SOLUTION
 
+**🎥 A [solution walkthrough video](https://podcast.ucsd.edu/watch/fa25/dsc10_b00#13:07) is available for this problem.**
+
 # END PROB

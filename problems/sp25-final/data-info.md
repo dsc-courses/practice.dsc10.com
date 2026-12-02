@@ -1,3 +1,15 @@
+#### Video 🎥
+
+Some problems on this exam have walkthrough videos available:
+
+- [Problem 1](https://podcast.ucsd.edu/watch/fa25/dsc10_b00/27#6:25)
+- [Problem 2](https://podcast.ucsd.edu/watch/fa25/dsc10_b00/27#18:15)
+- [Problem 5](https://podcast.ucsd.edu/watch/fa25/dsc10_b00#17:50)
+- [Problem 6](https://podcast.ucsd.edu/watch/fa25/dsc10_a00/27#11:30)
+- [Problem 8](https://podcast.ucsd.edu/watch/fa25/dsc10_a00/27#34:57)
+
+---
+
 *The Hunger Games* is a young adult dystopian fictional novel. The events take place in the future in the fictional country of Panem, which consists of 12 impoverished districts and a wealthy metropolitan area called the Capitol.
 
 The plot centers around an annual televised competition called the Hunger Games, in which children from the districts are forced to compete in a battle to the death. The participants, called tributes, are randomly selected via a lottery system. 
