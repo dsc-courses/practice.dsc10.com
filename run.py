@@ -1189,6 +1189,20 @@ def _normalize_from_lecture(url: str) -> str:
             return f"../../{url}"             # assets/... -> ../../assets/...
     return url
 
+def strip_lecture_video_intro(markdown: str) -> str:
+    """Omit the standard exam video preamble only in lecture descriptions.
+
+    Require both the leading Video heading and its separator so an unfamiliar
+    format is preserved instead of risking removal of dataset content.
+    """
+    intro = re.match(
+        r'\A\s*#{1,6}[ \t]+Video(?:[ \t]+🎥)?[ \t]*\r?\n'
+        r'.*?^---[ \t]*(?:\r?\n|\Z)',
+        markdown, flags=re.MULTILINE | re.DOTALL,
+    )
+    return markdown[intro.end():].lstrip() if intro else markdown
+
+
 def rewrite_paths_for_lecture(md_or_html: str) -> str:
     """
     Rewrites:
@@ -1368,7 +1382,7 @@ def write_lecture_pages():
                 info_path = os.path.join('problems', f'{item["data_info"]}.md')
                 if info_path not in data_descriptions:
                     with open(info_path, encoding='utf-8') as info_file:
-                        data_descriptions[info_path] = rewrite_paths_for_lecture(info_file.read())
+                        data_descriptions[info_path] = rewrite_paths_for_lecture(strip_lecture_video_intro(info_file.read()))
                 # Raw HTML fences keep the wrapper intact while Pandoc renders the
                 # shared Markdown, tables, math, and unique heading/code IDs normally.
                 description = (
