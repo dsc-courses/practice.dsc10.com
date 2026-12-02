@@ -1102,7 +1102,7 @@ def _lecture_source_paths():
     quizzes, and Discussion 1's own page to avoid duplicated practice problems.
     Pages with show_solution: false are skipped, so their solutions stay hidden.
 
-    Returns a sorted list of (problem_path, page_name, page_title, position),
+    Returns a sorted list of (problem_path, page_name, page_title, position, data_info),
     where position is the problem's number on that page. A problem used on
     several pages is attributed to its exam or quiz before Discussion 1.
     """
@@ -1122,10 +1122,11 @@ def _lecture_source_paths():
             continue
         page_name = os.path.basename(page_path).replace('.yml', '')
         page_title = params.get('title') or format_assignment_name(page_name)
+        data_info = params.get('data_info') if os.path.basename(os.path.dirname(page_path)) in ('exams', 'quizzes') else None
         for position, entry in enumerate(params.get('problems', []), start=1):
             problem_path = _problem_path_from_page_entry(entry)
             if os.path.exists(problem_path) and problem_path not in out:
-                out[problem_path] = (problem_path, page_name, page_title, position)
+                out[problem_path] = (problem_path, page_name, page_title, position, data_info)
 
     return sorted(out.values())
 
@@ -1139,13 +1140,13 @@ def collect_problems_by_lecture():
     """
     Scan canonical exam, quiz, and Discussion 1 problems; group by lecture number.
     Returns: dict[int, list[dict]] with keys like 1..25 and items:
-      {'path', 'page', 'title', 'q', 'body', 'avg', 'term'}
+      {'path', 'page', 'title', 'q', 'body', 'avg', 'term', 'data_info'}
     Each list is sorted easiest first (highest average score), with problems
     that have no average last; ties go to the newest term.
     """
     out = defaultdict(list)
     seen_by_lecture = defaultdict(set)
-    for md, page, title, q in _lecture_source_paths():
+    for md, page, title, q, data_info in _lecture_source_paths():
         with open(md, 'r', encoding='UTF-8') as f:
             raw = f.read()
         fm, body = _parse_frontmatter(raw)
@@ -1158,7 +1159,8 @@ def collect_problems_by_lecture():
                 continue
             seen_by_lecture[L].add(dedupe_key)
             out[L].append({'path': md, 'page': page, 'title': title, 'q': q, 'body': body,
-                           'avg': _average_of_problem(body), 'term': _term_sort_key(page)})
+                           'avg': _average_of_problem(body), 'term': _term_sort_key(page),
+                           'data_info': data_info})
     for L in out:
         out[L].sort(key=lambda d: (d['avg'] is None, -(d['avg'] or 0), -d['term']))
     return out
@@ -1320,6 +1322,7 @@ def write_lecture_pages():
     os.makedirs(base, exist_ok=True)
 
     written = []
+    data_descriptions = {}
     for L in sorted(problems_by_lec.keys()):
         items = problems_by_lec[L]
 
@@ -1360,10 +1363,26 @@ def write_lecture_pages():
                 f'Question {item["q"]} from {item["title"]}</a></p>\n'
             )
 
+            description = ''
+            if item.get('data_info'):
+                info_path = os.path.join('problems', f'{item["data_info"]}.md')
+                if info_path not in data_descriptions:
+                    with open(info_path, encoding='utf-8') as info_file:
+                        data_descriptions[info_path] = rewrite_paths_for_lecture(info_file.read())
+                # Raw HTML fences keep the wrapper intact while Pandoc renders the
+                # shared Markdown, tables, math, and unique heading/code IDs normally.
+                description = (
+                    '\n```{=html}\n<details class="lec-data-description">\n'
+                    '<summary>View data description</summary>\n'
+                    '<div class="lec-data-description-body">\n```\n\n'
+                    + data_descriptions[info_path]
+                    + '\n\n```{=html}\n</div>\n</details>\n```\n\n'
+                )
+
             avg_attr = f' data-avg="{item["avg"]:.2f}"' if item['avg'] is not None else ''
             page_md += (
                 f'::: {{.lec-problem{avg_attr} data-term="{item["term"]}"}}\n'
-                + src_line + q_html + "\n\n---\n\n:::\n\n"
+                + src_line + description + q_html + "\n\n---\n\n:::\n\n"
             )
 
         page_md += LECTURE_SORT_SCRIPT
