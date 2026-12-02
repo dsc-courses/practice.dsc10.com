@@ -50,6 +50,12 @@ A one-page build doesn't refresh the lecture pages or the homepage, so a problem
 
 ## Writing problems
 
+On By Lecture pages, questions from a quiz or exam with a `data_info` entry
+automatically include a collapsed “View data description” panel. Edit the
+referenced Markdown file in `problems/` to update both the original page and
+its lecture-page panels; no duplicated descriptions or per-question settings
+are needed.
+
 Style guide for writing up problems:
 
 - **Answer:** should be bolded followed by unbolded answer(s), comma separated if it fits on one line, or each answer on a new line if it doesn't fit on one line
