@@ -144,3 +144,35 @@ run.update_page('pages/exams/fa99-midterm.yml')
     assert 'UPDATED-CONTEXT' in exam and 'ORIGINAL-CONTEXT' not in exam
     assert 'lec-data-description' not in exam
     assert 'UPDATED-CONTEXT' in build(site).select_one('.lec-data-description').get_text()
+
+
+def test_video_preambles_removed_only_from_lecture_descriptions(site):
+    # Real fixtures cover both Markdown link lists and HTML walkthrough links.
+    sources = [p for p in (REPO / 'problems').rglob('data-info.md')
+               if p.read_text().startswith('#### Video 🎥')]
+    assert sources
+    import run
+    for source in sources:
+        original = source.read_text()
+        expected = original.split('\n---\n', 1)[1].lstrip()
+        assert run.strip_lecture_video_intro(original) == expected, source
+    for unchanged in ('Video streaming services are popular.',
+                      '#### Video 🎥\n\nNo separator: preserve this.',
+                      'Dataset first.\n\n#### Video 🎥\nLink\n---\nMore data'):
+        assert run.strip_lecture_video_intro(unchanged) == unchanged
+
+    source = REPO / 'problems/fa25-final/data-info.md'
+    original = source.read_text()
+    info = site.write('problems/fa99-midterm/data-info.md', original)
+    page = site.root / 'pages/exams/fa99-midterm.yml'
+    page.write_text(page.read_text() + 'data_info: fa99-midterm/data-info\n')
+    panel = build(site).select_one('.lec-data-description')
+    assert 'Winter is coming' in panel.get_text()
+    assert 'snow' in panel.get_text()
+    assert not panel.select('a[href*="podcast.ucsd.edu"]')
+    assert 'walkthrough' not in panel.get_text()
+    assert panel.img['src'] == '../../assets/images/fa25-final/data-info.jpg'
+    exam = BeautifulSoup((site.root / 'docs/fa99-midterm/index.html').read_text(), 'lxml')
+    assert len(exam.select('a[href*="podcast.ucsd.edu"]')) == 5
+    assert 'Winter is coming' in exam.get_text()
+    assert info.read_text() == original
