@@ -523,7 +523,7 @@ Below, you'll find an archive of past quizzes. Note that different quarters had 
     </tr>
     <tr class="arch-cont">
       <td><a href='sp24-quiz3/index.html'>Quiz 3</a></td>
-      <td>13, 15, and 16</td>
+      <td>13, 15, 16</td>
       <td>Restaurants</td>
     </tr>
     <tr class="arch-cont">
