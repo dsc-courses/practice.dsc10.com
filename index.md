@@ -347,7 +347,7 @@ Below, you'll find an archive of past quizzes. Note that different quarters had 
   <tbody>
     <tr>
       <th scope="row" rowspan="4">Fall 2026</th>
-      <td rowspan="3">Peter Chi, Janine Tiefenbruck</td>
+      <td rowspan="4">Peter Chi, Janine Tiefenbruck</td>
       <td><a href='fa26-quiz1/index.html'>Quiz 1</a></td>
       <td>1–5</td>
       <td>Coleman's Catch</td>
