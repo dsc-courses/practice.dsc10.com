@@ -346,7 +346,7 @@ Below, you'll find an archive of past quizzes. Note that different quarters had 
   </thead>
   <tbody>
     <tr>
-      <th scope="row" rowspan="3">Fall 2026</th>
+      <th scope="row" rowspan="4">Fall 2026</th>
       <td rowspan="3">Peter Chi, Janine Tiefenbruck</td>
       <td><a href='fa26-quiz1/index.html'>Quiz 1</a></td>
       <td>1–5</td>
@@ -361,6 +361,11 @@ Below, you'll find an archive of past quizzes. Note that different quarters had 
       <td><a href='fa26-quiz3/index.html'>Quiz 3</a></td>
       <td>13–16</td>
       <td>Monsters Inc</td>
+    </tr>
+    <tr class="arch-cont">
+      <td><a href='fa26-quiz4/index.html'>Quiz 4</a></td>
+      <td>17–21</td>
+      <td>Apple picking in Julian</td>
     </tr>
     <tr>
       <th scope="row" rowspan="4">Spring 2026</th>
