@@ -5,7 +5,7 @@ Some problems on this exam have walkthrough videos available:
 - [Problem 5](https://podcast.ucsd.edu/watch/sp26/dsc10_b00/29#26:10)
 - [Problem 7](https://podcast.ucsd.edu/watch/wi26/dsc10_b00/27#22:15)
 - [Problem 8](https://podcast.ucsd.edu/watch/wi26/dsc10_b00/28#45:35)
-- [Problem 9](https://podcast.ucsd.edu/watch/wi26/dsc10_b00/27#43:20)
+- [Problem 9](https://podcast.ucsd.edu/watch/wi26/dsc10_b00/27#43:20) (9.1 only)
 - [Problem 11](https://podcast.ucsd.edu/watch/wi26/dsc10_b00/28#28:00)
 
 ---
