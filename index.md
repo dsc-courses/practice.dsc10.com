@@ -365,7 +365,7 @@ Below, you'll find an archive of past quizzes. Note that different quarters had 
     <tr class="arch-cont">
       <td><a href='fa26-quiz4/index.html'>Quiz 4</a></td>
       <td>17–21</td>
-      <td>Apple picking in Julian</td>
+      <td>Apple picking</td>
     </tr>
     <tr>
       <th scope="row" rowspan="4">Spring 2026</th>
