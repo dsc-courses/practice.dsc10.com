@@ -1,6 +1,11 @@
 #### Video 🎥
 
-<b><a href="https://podcast.ucsd.edu/watch/sp23/dsc10_b00/14">Here's a walkthrough video</a> of some of the problems on the exam.</b>
+- [Problem 3](https://podcast.ucsd.edu/watch/sp23/dsc10_b00/14#5:51)
+- [Problem 6](https://podcast.ucsd.edu/watch/sp23/dsc10_b00/14#17:12)
+- [Problem 7](https://podcast.ucsd.edu/watch/sp23/dsc10_b00/14#28:18)
+- [Problem 8](https://podcast.ucsd.edu/watch/sp23/dsc10_b00/14#34:44)
+- [Problem 10](https://podcast.ucsd.edu/watch/sp23/dsc10_b00/14#42:23)
+- [Problem 12](https://podcast.ucsd.edu/watch/sp23/dsc10_b00/14#48:22)
 
 ---
 

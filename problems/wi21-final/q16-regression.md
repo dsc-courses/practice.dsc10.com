@@ -15,5 +15,6 @@ the dependent and independent variables are the same, and consequently, the slop
 <average>93</average>
 # END SOLUTION
 
+**🎥 A [solution walkthrough video](https://podcast.ucsd.edu/watch/sp23/dsc10_b50/11#20:45) is available for this problem.**
 
 # END PROB

@@ -3,7 +3,7 @@
 Some problems on this exam have walkthrough videos available:
 
 - [Problem 1](https://podcast.ucsd.edu/watch/sp26/dsc10_b00/14#31:23)
-- [Problem 6](https://podcast.ucsd.edu/watch/sp26/dsc10_a00/14#12:50)
+- [Problem 6](https://podcast.ucsd.edu/watch/sp26/dsc10_a00/14#11:32)
 - [Problem 10](https://podcast.ucsd.edu/watch/fa25/dsc10_a00/29/kaltura#1:25)
 
 ---

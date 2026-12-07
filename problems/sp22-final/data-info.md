@@ -1,3 +1,14 @@
+#### Video 🎥
+
+Some problems on this exam have walkthrough videos available:
+
+- [Problem 17](https://podcast.ucsd.edu/watch/sp23/dsc10_a50#18:10)
+- [Problem 17](https://podcast.ucsd.edu/watch/sp23/dsc10_b50/11#12:16)
+- [Problem 18](https://podcast.ucsd.edu/watch/sp23/dsc10_a50#37:26)
+- [Problem 18](https://podcast.ucsd.edu/watch/sp23/dsc10_b50/11#33:34)
+
+---
+
 Welcome to <img src='../assets/images/sp22-final/ikea_logo.png' height=15> !
 
 
@@ -58,5 +69,4 @@ The first few rows of `app_data` are shown below, though `app_data` has many mor
 Assume that we have already run `import babypandas as bpd` and `import numpy as np`.
 
 **Tip:** Open this page in another tab, so that it is easy to refer to this data description as you work through the exam.
-
 

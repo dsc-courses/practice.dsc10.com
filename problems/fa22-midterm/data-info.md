@@ -1,6 +1,10 @@
 #### Video 🎥
 
-<b><a href="https://podcast.ucsd.edu/watch/sp23/dsc10_a00/14">Here's a walkthrough video</a> of some of the problems on the exam.</b>
+- [Problem 4](https://podcast.ucsd.edu/watch/sp23/dsc10_a00/14#3:51)
+- [Problem 6](https://podcast.ucsd.edu/watch/sp23/dsc10_a00/14#8:35)
+- [Problem 7](https://podcast.ucsd.edu/watch/sp23/dsc10_a00/14#21:26)
+- [Problem 8](https://podcast.ucsd.edu/watch/sp23/dsc10_a00/14#35:46)
+- [Problem 9](https://podcast.ucsd.edu/watch/sp23/dsc10_a00/14#45:42)
 
 ---
 
@@ -33,5 +37,4 @@ Assume that:
 - We have already run `import babypandas as bpd` and `import numpy as np`.
 
 **Tip:** Open this page in another tab, so that it is easy to refer to this data description as you work through the exam.
-
 

@@ -1,6 +1,16 @@
 #### Video 🎥
 
-<b><a href="https://podcast.ucsd.edu/watch/sp23/dsc10_a00/28">Here's a walkthrough video</a> of Problems 6-9, and <a href="https://podcast.ucsd.edu/watch/sp23/dsc10_b00/28">here's a walkthrough video</a> of Problems 10-14.</b>
+- [Problem 6](https://podcast.ucsd.edu/watch/sp23/dsc10_a00/28#7:40)
+- [Problem 6](https://podcast.ucsd.edu/watch/sp26/dsc10_b00/28#12:20)
+- [Problem 7](https://podcast.ucsd.edu/watch/sp23/dsc10_a00/28#18:24)
+- [Problem 8](https://podcast.ucsd.edu/watch/sp23/dsc10_a00/28#26:35)
+- [Problem 9](https://podcast.ucsd.edu/watch/sp23/dsc10_a00/28#38:50)
+- [Problem 10](https://podcast.ucsd.edu/watch/sp23/dsc10_b00/28#3:56)
+- [Problem 11](https://podcast.ucsd.edu/watch/sp23/dsc10_b00/28#13:43)
+- [Problem 12](https://podcast.ucsd.edu/watch/sp23/dsc10_a00/29#12:28)
+- [Problem 13](https://podcast.ucsd.edu/watch/sp23/dsc10_b00/28#26:51)
+- [Problem 14](https://podcast.ucsd.edu/watch/sp23/dsc10_b00/28#40:05)
+- [Problem 16](https://podcast.ucsd.edu/watch/sp23/dsc10_a00/29#3:53)
 
 ---
 

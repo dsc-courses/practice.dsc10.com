@@ -2,9 +2,9 @@
 
 Some problems on this exam have walkthrough videos available:
 
-- [Problem 7](https://podcast.ucsd.edu/watch/sp26/dsc10_a00/14#36:45)
-- [Problem 9](https://podcast.ucsd.edu/watch/sp26/dsc10_a00/14#5:15)
-- [Problem 10](https://podcast.ucsd.edu/watch/sp26/dsc10_a00/14#21:55)
+- [Problem 7](https://podcast.ucsd.edu/watch/sp26/dsc10_a00/14#36:51)
+- [Problem 9](https://podcast.ucsd.edu/watch/sp26/dsc10_a00/14#4:59)
+- [Problem 10](https://podcast.ucsd.edu/watch/sp26/dsc10_a00/14#21:37)
 
 ---
 

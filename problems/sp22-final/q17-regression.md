@@ -80,4 +80,8 @@ Prediction intervals get wider the further we get from the point $(\text{mean of
 
 # END SUBPROB
 
+**🎥 A [solution walkthrough video](https://podcast.ucsd.edu/watch/sp23/dsc10_a50#18:10) is available for this problem.**
+
+**🎥 A [solution walkthrough video](https://podcast.ucsd.edu/watch/sp23/dsc10_b50/11#12:16) is available for this problem.**
+
 # END PROB

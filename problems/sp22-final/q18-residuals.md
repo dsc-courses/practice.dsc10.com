@@ -104,4 +104,8 @@ Let's go through each answer choice.
 
 # END SUBPROB
 
+**🎥 A [solution walkthrough video](https://podcast.ucsd.edu/watch/sp23/dsc10_a50#37:26) is available for this problem.**
+
+**🎥 A [solution walkthrough video](https://podcast.ucsd.edu/watch/sp23/dsc10_b50/11#33:34) is available for this problem.**
+
 # END PROB

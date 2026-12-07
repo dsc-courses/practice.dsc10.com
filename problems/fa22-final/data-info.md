@@ -3,6 +3,8 @@
 Some problems on this exam have walkthrough videos available:
 
 - [Problem 6](https://podcast.ucsd.edu/watch/sp26/dsc10_a00/29#38:05)
+- [Problem 6](https://podcast.ucsd.edu/watch/sp23/dsc10_a00/29#21:57)
+- [Problem 7](https://podcast.ucsd.edu/watch/sp23/dsc10_a00/29#36:11)
 - [Problem 10](https://podcast.ucsd.edu/watch/sp26/dsc10_a00/29#42:55)
 
 ---

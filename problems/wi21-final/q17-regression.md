@@ -16,5 +16,6 @@ in 1 unit of x corresponds to a change in 20 units of y the slope will be 20).
 <average>96</average>
 # END SOLUTION
 
+**🎥 A [solution walkthrough video](https://podcast.ucsd.edu/watch/sp23/dsc10_b50/11#22:44) is available for this problem.**
 
 # END PROB
