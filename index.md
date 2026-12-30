@@ -29,7 +29,7 @@ in this class, you should work through <b><a href="pretest/index.html">these pra
 
 ---
 
-### 💯 Discussions for Fall 2026 {#discussions}
+### 💯 Discussions for Winter 2027 {#discussions}
 
 <center>
 <table class="table" style="width:60%">
@@ -46,57 +46,56 @@ in this class, you should work through <b><a href="pretest/index.html">these pra
     </tr>
   </thead>
   <tbody>
-    <tr>
+    <!--tr>
       <th scope="row">1</th>
-      <td>Monday, September 28th</td>
+      <td>Friday, January 8th</td>
       <td><a href="disc01/index.html">Getting Started With Jupyter Notebooks</a></td>
     </tr>
     <tr>
       <th scope="row">2</th>
-      <td>Monday, October 5th</td>
+      <td>Friday, January 15th</td>
       <td><a href="disc02/index.html">Arrays and DataFrames</a></td>
     </tr>
     <tr>
       <th scope="row">3</th>
-      <td>Monday, October 12th</td>
+      <td>Friday, January 22nd</td>
       <td><a href="disc03/index.html">Querying, Grouping, and Plotting</a></td>
     </tr>
     <tr>
       <th scope="row">4</th>
-      <td>Monday, October 19</td>
+      <td>Friday, January 29th</td>
       <td><a href="disc04/index.html">Functions, DataFrames, and Control Flow</a></td>
     </tr>
     <tr>
       <th scope="row">5</th>
-      <td>Monday, October 26th</td>
-      <td><a>Midterm Review</a></td>
-      <!-- Note: Discussion 5 is typically Probability and Simulation -->
+      <td>Friday, February 5th</td>
+      <td><a href="disc05/index.html">Probability and Simulation</a></td>
     </tr> 
     <tr>
       <th scope="row">6</th>
-      <td>Monday, November 2nd</td>
+      <td>Friday, February 12th</td>
       <td><a href="disc06/index.html">Sampling, Bootstrapping, and Confidence Intervals</a></td>
     </tr>
     <tr>
       <th scope="row">7</th>
-      <td>Monday, November 9th</td>
+      <td>Friday, February 19th</td>
       <td><a href="disc07/index.html">Standardization and the Normal Distribution</a></td>
     </tr>
     <tr>
       <th scope="row">8</th>
-      <td>Monday, November 16th</td>
+      <td>Friday, February 26th</td>
       <td><a href="disc08/index.html">The Central Limit Theorem and Hypothesis Testing</a></td>
     </tr>
     <tr>
       <th scope="row">9</th>
-      <td>Monday, November 23rd</td>
+      <td>Friday, March 5th</td>
       <td><a href="disc09/index.html">Total Variation Distance and Permutation Testing</a></td>
     </tr>
     <tr>
       <th scope="row">10</th>
-      <td>Monday, November 30th</td>
+      <td>Friday, March 12th</td>
       <td><a href="disc10/index.html">Regression</a></td>
-    </tr>
+    </tr-->
   </tbody>
 </table>
 </center>
